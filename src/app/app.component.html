@@ -8,6 +8,7 @@
       [nzTooltipVisible]="'always'"
       nzMax="10"
       nzMin="2"
+      [nzTipFormatter]="formatInterval"
       (ngModelChange)="onIntervalChange($event)"
     ></nz-slider>
     <div class="youtube-container">

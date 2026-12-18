@@ -32,6 +32,8 @@ export class AppComponent implements OnInit {
     })
   }
 
+  formatInterval = (seconds: number): string => `${seconds}s`;
+
   onIntervalChange($event: number): void {
     this.interval$.next($event);
   }

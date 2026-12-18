@@ -1,3 +1,56 @@
 [nz-typography] {
   font-family: "Bodoni Moda", serif;
 }
+
+// -------- interval slider: badge + handle, in the page's red/Bodoni style --------
+$brand-red: #d10000;
+
+.ant-tooltip {
+  .ant-tooltip-inner {
+    min-width: 3.25rem;
+    min-height: auto;
+    padding: 0.2rem 0.85rem 0.3rem;
+    border-radius: 999px;
+    background: $brand-red;
+    color: #fff;
+    font-family: "Bodoni Moda", serif;
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.3;
+    text-align: center;
+    letter-spacing: 0.02em;
+    box-shadow: 0 6px 16px rgba(209, 0, 0, 0.28);
+  }
+
+  .ant-tooltip-arrow-content {
+    background-color: $brand-red;
+    --antd-arrow-background-color: #{$brand-red};
+  }
+}
+
+.ant-slider {
+  .ant-slider-rail {
+    height: 3px;
+    background-color: rgba(209, 0, 0, 0.12);
+  }
+
+  .ant-slider-track,
+  &:hover .ant-slider-track {
+    height: 3px;
+    background-color: $brand-red;
+  }
+
+  .ant-slider-handle,
+  &:hover .ant-slider-handle:not(.ant-tooltip-open) {
+    width: 18px;
+    height: 18px;
+    margin-top: -7.5px;
+    border: 3px solid $brand-red;
+    background-color: #fff;
+    box-shadow: 0 2px 6px rgba(209, 0, 0, 0.25);
+  }
+
+  .ant-slider-handle:focus {
+    box-shadow: 0 0 0 5px rgba(209, 0, 0, 0.15);
+  }
+}
